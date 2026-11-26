@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="The Heritage Vow creates deeply personal wedding ceremonies inspired by traditions, stories, and promises carried through generations. Utah wedding celebrant Brandon Rutan.">
+<meta name="theme-color" content="#efe6d5">
+<title>The Heritage Vow | Rooted in history. United in love.</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --parchment:#F2EBDD;
+  --paper:#F7F3EA;
+  --walnut:#3A2920;
+  --oxblood:#6B302F;
+  --brass:#A18A5A;
+  --charcoal:#292827;
+  --muted:#756D65;
+  --line:#D8CDBB;
+  --serif:'Cormorant Garamond',Georgia,serif;
+  --sans:'DM Sans',Arial,sans-serif
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--walnut);font-family:var(--sans);line-height:1.75}
+a{color:inherit}
+.wrap{width:min(1160px,calc(100% - 48px));margin:auto}
+.eyebrow,.kicker{font-size:.66rem;letter-spacing:.22em;text-transform:uppercase;font-weight:600}
+.kicker{color:var(--oxblood);margin-bottom:18px}
+h1,h2,h3,p{margin-top:0}
+h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:.98}
+h1{font-size:clamp(4rem,8.5vw,7.2rem);max-width:900px;margin:24px 0}
+h2{font-size:clamp(2.8rem,5.2vw,5rem);margin-bottom:25px}
+h3{font-size:2.15rem;margin-bottom:12px}
+p{margin-bottom:19px}
+
+.topbar{position:absolute;z-index:5;top:0;left:0;right:0;color:var(--parchment);border-bottom:1px solid rgba(242,235,221,.25)}
+.nav{min-height:94px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.wordmark{text-decoration:none;display:flex;flex-direction:column;line-height:1}
+.wordmark strong{font:600 1.5rem var(--serif);letter-spacing:.13em}
+.wordmark span{font-size:.48rem;letter-spacing:.3em;text-transform:uppercase;margin-top:8px}
+.navlinks{display:flex;gap:30px;align-items:center}
+.navlinks a{text-decoration:none;font-size:.63rem;letter-spacing:.16em;text-transform:uppercase}
+.navlinks a:hover{color:#d9c9aa}
+.nav-cta{padding:11px 17px;border:1px solid rgba(242,235,221,.55)}
+
+.hero{
+  min-height:100vh;display:flex;align-items:flex-end;position:relative;color:var(--parchment);
+  overflow:hidden;
+  background:
+    linear-gradient(90deg,rgba(24,19,16,.79) 0%,rgba(24,19,16,.49) 48%,rgba(24,19,16,.28) 100%),
+    url('https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=2200&q=88') center/cover
+}
+.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,16,13,.18) 0%,transparent 45%,rgba(20,16,13,.76) 100%)}
+.hero-content{position:relative;z-index:1;padding:150px 0 92px}
+.hero .eyebrow{color:#e3d4b8}
+.hero .subhead{font:italic 1.5rem var(--serif);max-width:650px;color:#f1e8d8;margin-bottom:9px}
+.descriptor{font-size:.65rem;letter-spacing:.2em;text-transform:uppercase;color:#d7cbb9;margin-bottom:30px}
+.btn{
+  display:inline-block;text-decoration:none;padding:13px 23px;
+  border:1px solid rgba(242,235,221,.65);font-size:.63rem;letter-spacing:.18em;
+  text-transform:uppercase;transition:.25s
+}
+.btn:hover{background:var(--parchment);color:var(--charcoal)}
+.btn.dark{border-color:var(--walnut)}
+.btn.dark:hover{background:var(--walnut);color:var(--paper)}
+.motto{margin-top:45px;font:italic 1.12rem var(--serif);color:#d9c9aa}
+
+section{padding:112px 0}
+.intro{background:var(--paper)}
+.intro-grid{display:grid;grid-template-columns:1.02fr .98fr;gap:90px;align-items:start}
+.intro h2{max-width:650px}
+.ornament{color:var(--brass);font-size:1.5rem;margin:30px 0 25px}
+.intro-aside{font-size:.64rem;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.intro-copy{font-size:1.04rem;max-width:600px;padding-top:36px}
+.intro-copy p:last-child{margin-bottom:0}
+.brand-pillars{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}
+.brand-pillars span{font-size:.58rem;letter-spacing:.18em;text-transform:uppercase;border-bottom:1px solid var(--brass);padding-bottom:5px;color:var(--muted)}
+
+.heritage{background:var(--walnut);color:#eee6d7;position:relative}
+.heritage .kicker{color:#cdbb91}
+.heritage .section-head{max-width:760px;margin-bottom:58px}
+.heritage .section-head p{color:#d2c9bd}
+.ritual-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.ritual{min-height:455px;display:flex;flex-direction:column;justify-content:flex-end;padding:26px;position:relative;overflow:hidden;background:#33271f}
+.ritual:before{
+  content:"";position:absolute;inset:0;
+  background:linear-gradient(180deg,rgba(27,19,15,.05) 20%,rgba(27,19,15,.88) 100%),var(--photo) center/cover;
+  transition:transform .6s
+}
+.ritual:hover:before{transform:scale(1.04)}
+.ritual-content{position:relative;z-index:1}
+.ritual h3{font-size:2rem;margin-bottom:8px}
+.ritual p{font-size:.88rem;color:#e4ded3;margin-bottom:0}
+.ritual .number{font-size:.6rem;letter-spacing:.2em;color:#cdbb91;margin-bottom:10px}
+.heritage-cta{margin-top:44px}
+
+.tradition-note{
+  margin-top:54px;border-top:1px solid rgba(205,187,145,.35);padding-top:30px;
+  max-width:780px;font:italic 1.3rem var(--serif);color:#d9cfbf
+}
+
+.story{background:var(--parchment)}
+.story-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:80px;align-items:center}
+.story-photo{
+  min-height:690px;
+  background:linear-gradient(180deg,rgba(38,31,24,.04),rgba(38,31,24,.2)),
+  url('https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=1500&q=88') center/cover
+}
+.story-copy{max-width:650px}
+.story-copy .lead{font:italic 1.35rem var(--serif);color:var(--oxblood)}
+.story-copy strong{color:var(--walnut)}
+
+.pillars{background:var(--paper)}
+.section-head.center{text-align:center;max-width:760px;margin:0 auto 55px}
+.pillar-grid{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line)}
+.pillar{padding:38px 32px 10px;border-right:1px solid var(--line)}
+.pillar:last-child{border-right:0}
+.pillar-num{font:500 1rem var(--serif);color:var(--brass);margin-bottom:20px}
+.pillar p{color:var(--muted)}
+.experience-line{text-align:center;font:italic 1.35rem var(--serif);color:var(--oxblood);margin-top:54px}
+
+.immersive{
+  min-height:760px;display:flex;align-items:flex-end;color:#f3eadc;position:relative;
+  background:
+    linear-gradient(90deg,rgba(25,20,17,.77),rgba(25,20,17,.22)),
+    url('https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=2200&q=88') center/cover
+}
+.immersive .wrap{position:relative;z-index:1;padding-bottom:80px}
+.immersive .kicker{color:#d7c69f}
+.immersive h2{max-width:760px}
+.immersive p{max-width:620px;color:#e5ddd0}
+.immersive .btn{margin-top:8px}
+
+.founder{background:var(--walnut);color:#eee6d7}
+.founder-grid{display:grid;grid-template-columns:.82fr 1.18fr;gap:82px;align-items:center}
+.portrait{
+  min-height:650px;
+  background:linear-gradient(180deg,rgba(25,20,17,.04),rgba(25,20,17,.25)),
+  url('https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=1300&q=88') center/cover
+}
+.founder .kicker{color:#cdbb91}
+.founder-copy h2{max-width:700px}
+.founder-copy p{color:#d8d1c7;max-width:700px}
+.founder-copy .signature{font:italic 2rem var(--serif);color:#cdbb91;margin-top:30px}
+.founder .btn{margin-top:10px}
+
+.closing{background:var(--oxblood);color:#f3eadc;text-align:center;position:relative;overflow:hidden}
+.closing:after{
+  content:"✧";position:absolute;font:7rem var(--serif);color:rgba(239,230,213,.08);right:9%;top:8%
+}
+.closing .wrap{position:relative;z-index:1}
+.closing .kicker{color:#d7c69f}
+.closing h2{font-size:clamp(3rem,6vw,5.5rem)}
+.closing p{max-width:700px;margin:0 auto 30px;color:#eadfd4}
+.closing .motto{margin-top:42px;color:#dbc7a3}
+.closing .motto strong{font-style:normal;font-weight:500}
+
+footer{background:#211c18;color:#d9cdbd;padding:55px 0 28px}
+.footer-top{display:flex;justify-content:space-between;gap:30px;align-items:center;padding-bottom:30px;border-bottom:1px solid rgba(217,201,170,.2)}
+footer .wordmark{color:var(--parchment)}
+.footer-note{font:italic 1.2rem var(--serif);color:#d9c9aa;max-width:430px;text-align:right}
+.footer-bottom{display:flex;justify-content:space-between;gap:20px;padding-top:22px;font-size:.6rem;letter-spacing:.12em;text-transform:uppercase;color:#a99f95}
+.footer-bottom a{text-decoration:none}
+
+@media(max-width:900px){
+  .navlinks{gap:15px}
+  .navlinks a:not(.nav-cta){display:none}
+  .intro-grid,.story-grid,.founder-grid{grid-template-columns:1fr;gap:45px}
+  .ritual-grid{grid-template-columns:repeat(2,1fr)}
+  .pillar-grid{grid-template-columns:1fr}
+  .pillar{border-right:0;border-bottom:1px solid var(--line);padding:34px 0}
+  .pillar:last-child{border-bottom:0}
+  .story-photo,.portrait{min-height:500px}
+  .hero{min-height:800px}
+}
+@media(max-width:600px){
+  .wrap{width:min(100% - 34px,1160px)}
+  .nav{min-height:78px}
+  .wordmark strong{font-size:1.28rem}
+  .wordmark span{font-size:.42rem}
+  .nav-cta{padding:9px 12px}
+  .hero{min-height:760px;background-position:58% center}
+  .hero-content{padding:135px 0 70px}
+  h1{font-size:clamp(3.3rem,16vw,5.4rem)}
+  section{padding:82px 0}
+  .ritual-grid{grid-template-columns:1fr}
+  .ritual{min-height:400px}
+  .story-photo,.portrait{min-height:430px}
+  .immersive{min-height:650px}
+  .footer-top,.footer-bottom{align-items:flex-start;flex-direction:column}
+  .footer-note{text-align:left;max-width:300px}
+}
+</style>
+</head>
+<body>
+<header class="topbar"><nav class="nav wrap" aria-label="Main navigation"><a class="wordmark" href="#top" aria-label="The Heritage Vow home"><strong>THE HERITAGE VOW</strong><span>Utah · Wedding Ceremonies</span></a><div class="navlinks"><a href="#philosophy">Our Philosophy</a><a href="#ceremonies">Ceremonies</a><a href="#brandon">Your Celebrant</a><a class="nav-cta" href="#inquire">Begin Your Story</a></div></nav></header>
+<main id="top">
+<section class="hero"><div class="wrap hero-content"><div class="eyebrow">Historically grounded · Deeply personal</div><h1>Rooted in history.<br>United in love.<br>Bound by promise.</h1><p class="subhead">Wedding ceremonies shaped around your story, your values, and the traditions you choose to carry forward.</p><p class="descriptor">Utah · Personalized & heritage wedding ceremonies</p><a class="btn" href="#ceremonies">Explore Ceremonies</a><a class="btn" href="#inquire" style="margin-left:10px">Begin Your Story</a></div></section>
+<section class="intro" id="philosophy"><div class="wrap intro-grid"><div><div class="kicker">The heart of the ceremony</div><h2>Your ceremony should feel like yours.</h2><div class="ornament">✧</div><div class="intro-aside">Story · Heritage · Promise · Legacy</div></div><div class="intro-copy"><p>Your wedding day is more than a gathering of family and friends. It is the beginning of a new chapter—and the ceremony is where you give that chapter meaning.</p><p>Every couple arrives with a story. The places that shaped you. The people who brought you here. The traditions you carry. The moments that changed you. The promises you want to make to one another.</p><p>Your ceremony should hold those things.</p><p>At The Heritage Vow, we create wedding ceremonies that bring your story together with the beauty and meaning of traditions that have endured across generations.</p><div class="brand-pillars"><span>Story</span><span>Heritage</span><span>Promise</span><span>Legacy</span></div></div></div></section>
+<section class="heritage" id="ceremonies"><div class="wrap"><div class="section-head"><div class="kicker">The Heritage Ceremony</div><h2>A ceremony written for the two people standing there.</h2><p>Your ceremony begins with your story. Your relationship, your values, the people who shaped you, and the promises you want to make become the foundation. Heritage traditions can then be woven into that ceremony when they genuinely belong.</p></div><div class="ritual-grid">
+<article class="ritual" style="--photo:url('https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=1000&q=88')"><div class="ritual-content"><div class="number">01 · HANDFASTING</div><h3>A binding of two lives.</h3><p>A deeply personal ritual using a cord or ribbon to symbolize the life you are choosing to build together.</p></div></article>
+<article class="ritual" style="--photo:url('https://images.unsplash.com/photo-1606800052052-a08af7148866?auto=format&fit=crop&w=1000&q=88')"><div class="ritual-content"><div class="number">02 · OATHING STONES</div><h3>A promise you can hold.</h3><p>A stone can carry the meaning of a place, a family, or the promises you make in the moment.</p></div></article>
+<article class="ritual" style="--photo:url('https://images.unsplash.com/photo-1519657337289-077653f724ed?auto=format&fit=crop&w=1000&q=88')"><div class="ritual-content"><div class="number">03 · UNITY TRADITIONS</div><h3>Meaning in the moment.</h3><p>Candles, vessels, cords, rings, and other symbolic acts chosen with intention rather than simply added for ceremony's sake.</p></div></article>
+<article class="ritual" style="--photo:url('https://images.unsplash.com/photo-1507504031003-b417219a0fde?auto=format&fit=crop&w=1000&q=88')"><div class="ritual-content"><div class="number">04 · HERITAGE CEREMONIES</div><h3>Tradition made your own.</h3><p>Explore family, cultural, historical, or place-based traditions and thoughtfully bring the elements that matter into your ceremony.</p></div></article>
+</div><div class="tradition-note">The Heritage Ceremony is the heart of the experience. The Heritage Tradition is what we add when a ritual, custom, or inherited practice gives your story deeper meaning.</div><div class="heritage-cta"><a class="btn" href="#inquire">Begin Your Ceremony</a></div></div></section>
+<section class="story"><div class="wrap story-grid"><div class="story-photo" role="img" aria-label="Couple sharing an intimate wedding moment"></div><div class="story-copy"><div class="kicker">The Heritage Ceremony</div><h2>Your story deserves more than a script.</h2><p class="lead">There is no universal script or template for a marriage ceremony.</p><p>Your ceremony should reflect who you are, where you came from, and—most importantly—the promise you are making to one another.</p><p>Before your ceremony is written, I want to know the two people who are standing there. The goal is not simply to make a ceremony personal on paper. It is to make the words feel unmistakably like you when they are spoken aloud.</p><p>How you met. What you've overcome. What makes you laugh. Who you love. The people who helped shape you.</p><p>The promises you want to make—and the life you hope to build together.</p><p>Those details become the foundation of your ceremony.</p><p>The result isn't a collection of borrowed words. It is a ceremony written for <strong>you</strong>, spoken to <strong>you</strong>, and remembered as <strong>yours</strong>.</p></div></div></section>
+<section class="pillars"><div class="wrap"><div class="section-head center"><div class="kicker">The experience</div><h2>Beautifully prepared. Authentically lived.</h2></div><div class="pillar-grid"><article class="pillar"><div class="pillar-num">01 · DISCOVER</div><h3>We begin with your story.</h3><p>We take the time to understand how you met, what shaped you, who you love, what you believe, and what you are promising one another.</p></article><article class="pillar"><div class="pillar-num">02 · CREATE</div><h3>Your ceremony takes shape.</h3><p>Your story becomes the structure, language, rituals, readings, and promises that make the ceremony unmistakably yours.</p></article><article class="pillar"><div class="pillar-num">03 · CELEBRATE</div><h3>You live the promises.</h3><p>The finished ceremony should feel natural in the room, meaningful in the moment, and worthy of remembering for years to come.</p></article></div><div class="experience-line">Beautifully prepared. Authentically lived.</div></div></section>
+<section class="immersive"><div class="wrap"><div class="kicker">The Heritage Tradition</div><h2>Some traditions are inherited. Others become yours.</h2><p>Handfasting. Oathing stones. Ring warming. Family blessings. Unity traditions. Cultural and family customs. The point is not to decorate a ceremony with tradition, but to choose the practices that carry real meaning for you and thoughtfully make them your own.</p><a class="btn" href="#inquire">Explore Your Traditions</a></div></section>
+<section class="founder" id="brandon"><div class="wrap founder-grid"><div class="portrait" role="img" aria-label="Portrait of Brandon Rutan, founder and celebrant"></div><div class="founder-copy"><div class="kicker">The person behind the ceremony</div><h2>Brandon Rutan</h2><h3>I believe your vows deserve to sound like you.</h3><p>A wedding ceremony is one of the few moments in life when everyone you love gathers together for the same reason: to witness you make a promise.</p><p>That deserves care. It deserves intention. And, above all, it deserves to sound like the two people making the promise.</p><p>As the founder of The Heritage Vow, I work with couples to create ceremonies that are personal, meaningful, and rooted in something deeper than a standard wedding script.</p><p>Whether your vision draws from family tradition, historic traditions, cultural heritage, or simply the story the two of you have built together, my role is to help you turn that vision into words worth remembering.</p><a class="btn" href="#inquire">Begin Your Story</a></div></div></section>
+<section class="closing" id="inquire"><div class="wrap"><div class="kicker">Begin your story</div><h2>Your story is worth being told well.</h2><p>Let's create a ceremony that belongs to you.</p><a class="btn" href="mailto:hello@theheritagevow.com?subject=Wedding%20Ceremony%20Inquiry">Begin Your Story</a><div class="motto">From love, we build; through love, we endure.</div></div></section>
+</main>
+<footer><div class="wrap"><div class="footer-top"><a class="wordmark" href="#top"><strong>THE HERITAGE VOW</strong><span>Utah · Wedding Ceremonies</span></a><div class="footer-note">From love, we build; through love, we endure.</div></div><div class="footer-bottom"><span>© 2026 The Heritage Vow</span><span>Utah · Personalized & heritage wedding ceremonies</span><a href="#top">Back to top ↑</a></div></div></footer>
+</body>
+</html>
